@@ -37,19 +37,6 @@ but the copy fails with MSB3021/MSB3027. Close the game, then rebuild.
   them and own nothing but their own glue, so changing how troops are ranked or bucketed is a
   one-file change. Do not reintroduce a local comparer in a patch.
 
-## Pull requests
-
-Follow [.github/pull_request_template.md](.github/pull_request_template.md): three sections,
-bullet points, **30 lines maximum**, and under 20 for most changes.
-
-- **What is the problem?** - the symptom and the cause. Not the investigation that found it.
-- **How is the problem solved?** - one bullet per change.
-- **How is the solution tested?** - what was actually run, and the check that would have
-  caught the change being wrong. Say plainly when something was not tested.
-
-`gh pr create --body` does **not** apply the template file, so fill the sections in by hand.
-Background and reasoning belong in code comments or in this file, not in a PR body.
-
 ## Architecture
 
 Three vanilla builders. Two are on `TooltipRefresherCollection`; the third is on a view model and
