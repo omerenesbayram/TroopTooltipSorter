@@ -29,6 +29,14 @@ relocates the game. Paths live in [Directory.Build.props](Directory.Build.props)
 **The game locks the deployed DLL.** If Bannerlord or its launcher is running, the build compiles
 but the copy fails with MSB3021/MSB3027. Close the game, then rebuild.
 
+## Conventions
+
+- **File-scoped namespaces everywhere** (`namespace X;`), not block-scoped. Saves a level of
+  indentation across the whole file.
+- **Sorting lives in `HeadcountSorter`, tier splitting in `TierSummarySplitter`.** The patches call
+  them and own nothing but their own glue, so changing how troops are ranked or bucketed is a
+  one-file change. Do not reintroduce a local comparer in a patch.
+
 ## Architecture
 
 Three vanilla builders. Two are on `TooltipRefresherCollection`; the third is on a view model and

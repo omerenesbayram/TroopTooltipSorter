@@ -79,10 +79,6 @@ Cavalry T4+       68
 Cavalry T3-      193
 ```
 
-This one never worked in any earlier release. The battle screen does not use the map tooltip at
-all — it builds its own rows — so the patches that covered every other tooltip simply never ran
-here. See [How it works](#how-it-works).
-
 ---
 
 ## Requirements
